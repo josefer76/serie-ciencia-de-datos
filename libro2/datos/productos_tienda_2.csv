@@ -1,0 +1,13 @@
+producto;categoria;precio_lista;costo_unitario
+camisa;ropa;45000;24000
+jean;ropa;120000;66000
+chaqueta;ropa;230000;128000
+medias;ropa;15000;6000
+gorra;ropa;35000;17000
+sarten;hogar;89000;52000
+olla;hogar;75000;43000
+toalla;hogar;32000;15000
+cojin;hogar;28000;12000
+audifonos;electronica;150000;98000
+cargador;electronica;45000;21000
+parlante;electronica;210000;140000
